@@ -1,38 +1,20 @@
 # Downloads Sorter
 
-Ein kleines Python-Skript, das meinen Downloads-Ordner automatisch sortiert.
+My Downloads folder kept getting messy, so I wrote a small Python script to organize it.
 
-Die Dateien werden anhand ihrer Dateiendung erkannt und in passende Unterordner verschoben. Bilder landen zum Beispiel in „Images“ und PDF-Dateien in „Documents“.
+The script sorts files into folders based on their extensions, including images, documents, videos, music, and source code.
 
-## Funktionen
+Missing folders are created automatically. Existing files are never overwritten, and unknown file types are left untouched.
 
-- Bilder, Videos, Dokumente und Musik sortieren
-- Archive und Installationsdateien sortieren
-- Code-Dateien wie C, Java und Python in eigene Ordner verschieben
-- Benötigte Ordner automatisch erstellen
-- Dateien überspringen, wenn im Ziel bereits derselbe Dateiname existiert
+## Usage
 
-Unbekannte Dateitypen bleiben im Downloads-Ordner liegen. Vorhandene Unterordner werden nicht durchsucht.
+Run the following command in the project directory.
 
-## Starten
+    python DownloadsSorter.py
 
-Für das Skript wird Python 3 benötigt. Zusätzliche Pakete sind nicht nötig.
+No external dependencies required.
 
-Im Projektordner folgenden Befehl ausführen:
+## Built with
 
-```bash
-python DownloadsSorter.py
-```
-
-Beim Ausführen werden die Dateien direkt in die passenden Unterordner verschoben.
-
-## Anpassung
-
-Die Dateiendungen und Zielordner stehen im Dictionary `extensions`. Dort können weitere Einträge hinzugefügt oder bestehende geändert werden.
-
-Zum Beispiel:
-
-```python
-".pdf": "Documents",
-".py": "Python",
-```
+- Python
+- os & shutil
